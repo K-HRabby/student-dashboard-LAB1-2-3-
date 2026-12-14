@@ -1,0 +1,63 @@
+/* ===== Design tokens (CSS custom properties) ===== */
+:root {
+  /* Colors */
+  --color-primary: #4f46e5;
+  --color-primary-dark: #4338ca;
+  --color-bg: #f5f7fb;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-badge-bg: #eef2ff;
+  --color-header: #4f46e5;
+  --color-danger: #dc2626;
+  --color-success: #16a34a;
+
+  /* Font sizes */
+  --font-size-sm: 0.8rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Dark theme: same variable names, different values ===== */
+[data-theme='dark'] {
+  --color-primary: #818cf8;
+  --color-primary-dark: #6366f1;
+  --color-bg: #0f172a;
+  --color-surface: #1e293b;
+  --color-text: #e5e7eb;
+  --color-text-muted: #9ca3af;
+  --color-border: #334155;
+  --color-badge-bg: #273449;
+  --color-header: #312e81;
+  --color-danger: #f87171;
+  --color-success: #22c55e;
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Base styles ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-size: var(--font-size-md);
+  background: var(--color-bg);
+  color: var(--color-text);
+}
